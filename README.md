@@ -4,4 +4,4 @@ s3:/tf-remote-backend-rumman/bootstrap-s3-created-remote/ <!-- for its own remot
 
 s3:/tf-remote-backend-rumman/tf-remote-backend/ <!-- the tf project one -->
 
-Creating with Terraform: EC2, S3, VPC, EKS(not added yet)
+Creating with Terraform: EC2, S3, VPC:subnets,Routing,gateways,Security Groups, EKS(not added yet)
