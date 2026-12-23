@@ -1,0 +1,14 @@
+# import {
+#	to = aws_instance.new_import_instance
+#	id = "i-0d41f02d3d5dadc7f"
+# }
+
+import {
+  to = aws_s3_bucket.test-bucket  
+  id = "test-bucket-672283019949-ap-southeast-2-an"
+}
+
+import {
+  to = aws_s3_bucket.tf-bucket
+  id = "tf-bucket-672283019949-ap-southeast-2"
+}
